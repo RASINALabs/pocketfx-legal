@@ -1,51 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FX Mate — Privacy Policy</title>
 <style>
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;margin:0;background:#F5F7FB;color:#1F2937;line-height:1.65}
-  header{background:linear-gradient(135deg,#3B82F6,#1E40AF);color:#fff;padding:28px 20px}
-  header h1{margin:0;font-size:26px}
-  header p{margin:6px 0 0;opacity:.85;font-size:14px}
-  main{max-width:760px;margin:0 auto;padding:24px 20px 60px}
-  h2{font-size:18px;margin:28px 0 8px;color:#111827}
-  a{color:#2563EB}
-  footer{max-width:760px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:#6B7280}
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1f2937; --muted: #6b7280; --link: #0f766e; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0f1115; --fg: #e5e7eb; --muted: #9aa3af; --link: #5eead4; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 28px 0 6px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 22px; }
+  a { color: var(--link); }
+  nav { margin-top: 40px; font-size: 14px; color: var(--muted); }
 </style>
 </head>
 <body>
-<header>
-  <h1>FX Mate — Privacy Policy</h1>
-  <p>Effective date: 9 June 2026</p>
-</header>
 <main>
-  <p>FX Mate is built to respect your privacy and to collect as little information as possible.</p>
-
-  <h2>1. Information stored on your device</h2>
-  <p>The app saves the following ONLY on your phone, so it can reopen the way you left it: your chosen currencies, your display preferences (such as dark mode), any custom exchange rates you enter, and the most recent exchange rates it downloaded. This information stays on your device and is not sent to us.</p>
-
-  <h2>2. We do not collect personal information</h2>
-  <p>There are no accounts to create. We do not ask for, collect, or store your name, email, contacts, photos, or location, and we do not track you across other apps or websites.</p>
-
-  <h2>3. Exchange rate data</h2>
-  <p>When you tap Refresh, your device contacts a third-party exchange-rate provider (exchangerate-api.com, via open.er-api.com) to download current rates. The app only requests publicly available rate data and does not send them any personal information. Their handling of your network request is governed by their own privacy policy.</p>
-
-  <h2>4. Analytics and advertising</h2>
-  <p>This version of the app contains no analytics and no advertising. If advertising or a paid "premium" option is added in a future version, this policy will be updated to clearly describe the providers involved (for example, Google AdMob for ads and the app stores for purchases) before those features go live.</p>
-
-  <h2>5. Children</h2>
-  <p>The app is a general-purpose utility suitable for all ages and does not knowingly collect information from anyone.</p>
-
-  <h2>6. Changes to this policy</h2>
-  <p>We may update this policy from time to time. The effective date above shows when it last changed.</p>
-
-  <h2>7. Contact</h2>
-  <p>Questions about privacy? Contact: <a href="mailto:RASINALabs@gmail.com">RASINALabs@gmail.com</a></p>
+<h1>FX Mate — Privacy Policy</h1>
+<p>Effective date: 2 November 2026</p>
+<p>FX Mate is built to collect as little information as possible. The currency converter works without an account and keeps your settings on your phone. The optional Nearby exchanges feature needs a little more, explained below. We never ask travellers for a name, email address or phone number.</p>
+<h2>1. Information stored on your device</h2>
+<p>The app saves the following on your phone so it reopens the way you left it: your chosen currencies, display preferences (such as dark mode and whether to send crash reports), custom exchange rates you enter, and the latest exchange rates it downloaded. Converter settings and rate tables are stored locally. Nearby sign-in credentials are also stored on your phone and are sent to our backend to authenticate requests.</p>
+<h2>2. Exchange rate data</h2>
+<p>Your device downloads reference rates from Exchange Rate API (exchangerate-api.com, through open.er-api.com). It checks when you start or return to the app and attempts a download if there is no valid saved download time or the last successful download was over an hour ago. You can also tap Refresh, except within a minute of the last successful download. If a download fails, the app keeps its saved rates. 'Rates as of' shows the provider's update time; it is not the download time. The rate request does not include the amounts you enter, your chosen currency pairs or your Nearby ID. The provider receives your IP address and ordinary network-request information and handles it under its privacy policy.</p>
+<h2>3. Nearby exchanges (optional)</h2>
+<p>Nearby does not start its backend session at app launch. It starts when you first open Nearby; using Settings to delete an existing Nearby account can also contact the backend. After that, sign-in information can refresh while the app is in the foreground, and requests already started can finish after you close the screen.</p>
+<p>Location. With your permission, the app reads your location while Nearby is open — never in the background. Your phone works out exact distances to exchange counters itself. For searches sent to our Nearby backend, the app rounds the search origin to a grid designed to be about 2.2 km across at ordinary latitudes. We do not keep a search-location history in the application database. A suggestion can retain the rounded search area as described below. Native maps and technical logs are separate, as explained in sections 5 and 7. If you don't share your location, you can choose a city instead: the server then receives that city's centre, rounded the same way, and the app doesn't save your choice.</p>
+<p>Anonymous account. The first time you open Nearby, the app creates an anonymous account: a random ID with no name, email or password. It lets us apply the rules for reports. Nearby does not ask for your name or email. If you lose access to its anonymous sign-in, we may be unable to identify your old account. Contact us for help; do not email passwords or sign-in tokens.</p>
+<p>What we store with your anonymous ID:</p>
+<ul><li>Problems you report about a counter (the type of problem and any note you write). We review open reports and close any still open after 90 days from submission; closing an old report does not mean the problem was fixed. We delete the report after 180 days from closure or 270 days from submission, whichever comes first.</li><li>Problems you report about an exchange with no board yet (the type of problem and any note you write). We keep and delete these on the same schedule as reports about counters.</li><li>Exchanges you suggest (the name and details you type, plus the rounded search area, which may be a city you chose). We remove the link to your account after 30 days. After 180 days we clear the details and area; we keep the name, status and submission time to help invite the business to join, then delete the remaining suggestion after 400 days. Please do not include personal information about yourself or others.</li></ul>
+<p>A daily cleanup job applies these age limits. Deletion normally occurs at the next successful daily run after a cutoff, so it can take about one extra day; a failed run can take longer and needs follow-up. Anonymous accounts have no automatic inactivity expiry yet. They remain until the account is deleted.</p>
+<p>What businesses see. Businesses that list counters see totals only — for example the number of direction requests per day and the types of problems reported. They never see your ID, your location, or your notes. The daily counter totals contain no traveller account IDs. We retain them until the daily cleanup removes rows with a UTC date more than 400 days old, or the counter is deleted.</p>
+<h2>4. FX Mate Plus</h2>
+<p>FX Mate Plus (board rates by subscription) isn't available in this version of FX Mate. We'll update this policy before it is.</p>
+<h2>5. Maps</h2>
+<p>On Android, native maps use Google Maps; on iPhone, they use Apple Maps. A native map uses the search origin and counter locations to show the area, and can show your position when you use device location. The map provider processes map, device and network information under its own privacy terms. Google's Android Maps SDK also collects technical information and a map-specific identifier. This is separate from the rounded search sent to our backend. If native maps are unavailable, FX Mate draws a simple map. Choosing Directions opens Google Maps with the counter's location, where Google's handling applies.</p>
+<p>Exchanges with no board yet. Nearby also shows exchanges that haven't joined FX Mate. Their names, addresses, locations, opening hours, websites and phone numbers come from OpenStreetMap (© OpenStreetMap contributors, available under the Open Database License) and were checked against public sources such as each business's own website. FX Mate doesn't contact OpenStreetMap unless you open its credit link. When you tap Directions, FX Mate opens Google Maps (or your maps app) with the exchange's coordinates. That service then handles the request under its own privacy policy.</p>
+<h2>6. Businesses that list counters</h2>
+<p>If you register a business in FX Mate for Business, we collect your sign-in email address, the business name, registration (ABN) and licence numbers, contact details, counter names, addresses, map locations and opening hours, and the rates and fees you post. Live counter listings show names, addresses, counter phone numbers, locations, opening hours and match scores. Board rates and fees are not shown in this version of FX Mate. Sign-in email, registration and licence numbers are not part of the public listing. We also record business membership, listing status, the current accepted terms version and acceptance time, and record creation and update times. Counter coordinates are public: use the counter's position, not a private address.</p>
+<p>Business and counter records have no automatic expiry. On a verified closure request, we remove that business, its memberships and counters, posted boards, and related ratings, reports, rate views and daily totals from our active database. Closing a business does not automatically delete sign-in accounts, other businesses or suggestions. Tell us separately if you want an otherwise-unused sign-in account removed.</p>
+<p>The business portal stores sign-in information in your browser and uses emailed links to sign you in. Unsaved counter and board drafts are kept in the open tab's memory. If your session expires, the draft is hidden until you sign in with the same account. Closing or reloading that tab, signing out, or signing in as a different account clears that editor. A draft is not saved to our database until you choose a save action.</p>
+<h2>7. Who processes data for us</h2>
+<p>Supabase (database, sign-in and server functions, hosted in Sydney, Australia), Google and Apple (app stores and maps), exchangerate-api.com (exchange rates) and, on Android if crash reports are on, Sentry (crash reports). The business portal's hosting and sign-in email services also process network and sign-in information. Opening our public legal pages contacts their web host, and contacting support sends information to our email service. Technical and authentication logs can include account IDs, IP addresses, request times and error details. They are kept separately from the active application database; on our current Supabase plan they are kept for up to a day, and we do not keep database backups. We do not sell personal information. FX Mate contains no advertising. We record limited Nearby activity for report rules, abuse prevention and aggregate statistics.</p>
+<p>Crash reports (Android). If the app hits an error and Settings › Send crash reports is on, it sends the error and where it happened in the app, the app version, and your phone's make, model and Android version to Sentry, our crash-reporting service. Reports do not include your Nearby ID, your location or anything you type; Sentry receives your IP address when a report arrives. Sentry stores reports in Germany (EU) and deletes them after 30 days; its backups are deleted within 90 days. Crash reports are not linked to your Nearby account, so Delete my Nearby data does not remove them; contact us to ask for their removal. You can turn crash reports off at any time in Settings.</p>
+<h2>8. Security</h2>
+<p>Information sent between the app and our server is encrypted in transit (HTTPS). Database access rules restrict private account records and business data to authorised users. Public listings and aggregate match scores are available through the app; only FX Mate administrators can read individual report notes and suggestions.</p>
+<h2>9. Deleting your data</h2>
+<p>In the app, open Settings › Delete my Nearby data. This deletes your anonymous account and its linked records from our active application database (your reports). If this device has no signed-in Nearby account, the app cannot check whether an older account still exists. Suggestions remain without the account link, subject to the limits in section 3; this does not guarantee that text you entered cannot identify someone. Counter-level daily totals remain for 400 days unless the counter is deleted. Technical logs follow section 7 and are not erased by the in-app button. Businesses can request closure by emailing <a href="mailto:RASINALabs@gmail.com">RASINALabs@gmail.com</a>; we verify authority, hide the listings, delete the business's active-database records and remove an otherwise-unused requested login. We aim to complete a verified business closure within 30 days and explain any delay.</p>
+<h2>10. Access, correction and complaints</h2>
+<p>You can ask us what information we hold about you, ask us to correct it, or complain about how we handle it, by emailing us. If you are not satisfied with our response, you can contact the Office of the Australian Information Commissioner (oaic.gov.au).</p>
+<h2>11. Children</h2>
+<p>The app is a general-purpose utility suitable for all ages. We do not knowingly collect information that identifies children.</p>
+<h2>12. Changes to this policy</h2>
+<p>We may update this policy from time to time. The effective date above shows when it last changed; if a change affects how we use information you have already given us, we will tell you in the app.</p>
+<h2>13. Contact</h2>
+<p>Questions about privacy? Contact: <a href="mailto:RASINALabs@gmail.com">RASINALabs@gmail.com</a></p>
+<nav><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="business-terms.html">Business Listing Terms</a></nav>
 </main>
-<footer>
-  <p><a href="index.html">FX Mate</a> · <a href="terms.html">Terms of Use</a></p>
-</footer>
 </body>
 </html>
